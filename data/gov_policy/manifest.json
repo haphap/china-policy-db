@@ -2,35 +2,35 @@
   "backfill_failures": [],
   "categories": {
     "bumenfile": {
-      "last_crawled_at": "2026-11-30T03:31:39+00:00",
-      "last_seen_records": 9,
+      "last_crawled_at": "2026-12-01T11:01:14+00:00",
+      "last_seen_records": 10,
       "name": "国务院部门文件",
       "query_t": "zhengcelibrary_bm",
-      "total_count": 9,
+      "total_count": 10,
       "total_pages": 1
     },
     "gongbao": {
-      "last_crawled_at": "2026-11-30T03:31:44+00:00",
-      "last_seen_records": 9,
+      "last_crawled_at": "2026-12-01T11:01:18+00:00",
+      "last_seen_records": 15,
       "name": "国务院公报",
       "query_t": "zhengcelibrary_gb",
-      "total_count": 9,
+      "total_count": 15,
       "total_pages": 1
     },
     "gongwen": {
-      "last_crawled_at": "2026-11-30T03:31:37+00:00",
-      "last_seen_records": 0,
+      "last_crawled_at": "2026-12-01T11:01:11+00:00",
+      "last_seen_records": 1,
       "name": "国务院文件",
       "query_t": "zhengcelibrary_gw",
-      "total_count": 0,
+      "total_count": 1,
       "total_pages": 1
     },
     "otherfile": {
-      "last_crawled_at": "2026-11-30T03:31:42+00:00",
-      "last_seen_records": 22,
+      "last_crawled_at": "2026-12-01T11:01:16+00:00",
+      "last_seen_records": 23,
       "name": "政策解读",
       "query_t": "zhengcelibrary_or",
-      "total_count": 22,
+      "total_count": 23,
       "total_pages": 1
     }
   },
@@ -43,13 +43,13 @@
     "started_at": "2026-06-05T06:21:38+00:00",
     "window_days": 31
   },
-  "last_incremental_at": "2026-11-30T03:31:44+00:00",
+  "last_incremental_at": "2026-12-01T11:01:19+00:00",
   "last_run": {
     "fetched_pages": 4,
-    "finished_at": "2026-11-30T03:31:44+00:00",
-    "new_records": 40,
-    "parsed_records": 36549,
-    "started_at": "2026-11-30T03:31:35+00:00"
+    "finished_at": "2026-12-01T11:01:19+00:00",
+    "new_records": 49,
+    "parsed_records": 36568,
+    "started_at": "2026-12-01T11:01:08+00:00"
   },
   "last_window": {
     "categories": [
@@ -58,9 +58,9 @@
       "otherfile",
       "gongbao"
     ],
-    "end_date": "2026-11-30",
+    "end_date": "2026-12-01",
     "q": "",
-    "start_date": "2026-11-20"
+    "start_date": "2026-11-21"
   },
   "records": {}
 }
