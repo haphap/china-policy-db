@@ -5,7 +5,7 @@
       "first_pub_date": "2005-01-10",
       "jsonl_path": "gov_policy/parsed/policy_documents.jsonl",
       "last_pub_date": "2026-12-04",
-      "record_count": 36578
+      "record_count": 36580
     },
     "pboc_ops": {
       "csv_path": "pboc_ops/parsed/articles.csv",
@@ -15,6 +15,6 @@
       "record_count": 5323
     }
   },
-  "generated_at": "2026-12-04T11:10:24+00:00",
+  "generated_at": "2026-12-05T03:44:34+00:00",
   "schema_version": 1
 }
