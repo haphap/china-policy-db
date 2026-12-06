@@ -2,15 +2,15 @@
   "backfill_failures": [],
   "categories": {
     "bumenfile": {
-      "last_crawled_at": "2026-12-05T03:44:28+00:00",
-      "last_seen_records": 12,
+      "last_crawled_at": "2026-12-06T03:18:48+00:00",
+      "last_seen_records": 11,
       "name": "国务院部门文件",
       "query_t": "zhengcelibrary_bm",
-      "total_count": 12,
+      "total_count": 11,
       "total_pages": 1
     },
     "gongbao": {
-      "last_crawled_at": "2026-12-05T03:44:32+00:00",
+      "last_crawled_at": "2026-12-06T03:18:53+00:00",
       "last_seen_records": 15,
       "name": "国务院公报",
       "query_t": "zhengcelibrary_gb",
@@ -18,7 +18,7 @@
       "total_pages": 1
     },
     "gongwen": {
-      "last_crawled_at": "2026-12-05T03:44:26+00:00",
+      "last_crawled_at": "2026-12-06T03:18:46+00:00",
       "last_seen_records": 1,
       "name": "国务院文件",
       "query_t": "zhengcelibrary_gw",
@@ -26,11 +26,11 @@
       "total_pages": 1
     },
     "otherfile": {
-      "last_crawled_at": "2026-12-05T03:44:30+00:00",
-      "last_seen_records": 26,
+      "last_crawled_at": "2026-12-06T03:18:51+00:00",
+      "last_seen_records": 25,
       "name": "政策解读",
       "query_t": "zhengcelibrary_or",
-      "total_count": 26,
+      "total_count": 25,
       "total_pages": 1
     }
   },
@@ -43,13 +43,13 @@
     "started_at": "2026-06-05T06:21:38+00:00",
     "window_days": 31
   },
-  "last_incremental_at": "2026-12-05T03:44:33+00:00",
+  "last_incremental_at": "2026-12-06T03:18:54+00:00",
   "last_run": {
     "fetched_pages": 4,
-    "finished_at": "2026-12-05T03:44:33+00:00",
-    "new_records": 54,
-    "parsed_records": 36580,
-    "started_at": "2026-12-05T03:44:22+00:00"
+    "finished_at": "2026-12-06T03:18:54+00:00",
+    "new_records": 52,
+    "parsed_records": 36581,
+    "started_at": "2026-12-06T03:18:44+00:00"
   },
   "last_window": {
     "categories": [
@@ -58,9 +58,9 @@
       "otherfile",
       "gongbao"
     ],
-    "end_date": "2026-12-05",
+    "end_date": "2026-12-06",
     "q": "",
-    "start_date": "2026-11-25"
+    "start_date": "2026-11-26"
   },
   "records": {}
 }
