@@ -5,16 +5,16 @@
       "first_pub_date": "2005-01-10",
       "jsonl_path": "gov_policy/parsed/policy_documents.jsonl",
       "last_pub_date": "2026-12-08",
-      "record_count": 36584
+      "record_count": 36589
     },
     "pboc_ops": {
       "csv_path": "pboc_ops/parsed/articles.csv",
       "first_pub_date": "2004-01-05",
       "jsonl_path": "pboc_ops/parsed/articles.jsonl",
-      "last_pub_date": "2026-12-08",
-      "record_count": 5325
+      "last_pub_date": "2026-12-09",
+      "record_count": 5326
     }
   },
-  "generated_at": "2026-12-08T07:50:19+00:00",
+  "generated_at": "2026-12-09T06:52:31+00:00",
   "schema_version": 1
 }
