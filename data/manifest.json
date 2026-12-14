@@ -11,10 +11,10 @@
       "csv_path": "pboc_ops/parsed/articles.csv",
       "first_pub_date": "2004-01-05",
       "jsonl_path": "pboc_ops/parsed/articles.jsonl",
-      "last_pub_date": "2026-12-11",
-      "record_count": 5330
+      "last_pub_date": "2026-12-14",
+      "record_count": 5333
     }
   },
-  "generated_at": "2026-12-13T09:45:43+00:00",
+  "generated_at": "2026-12-14T10:04:07+00:00",
   "schema_version": 1
 }
