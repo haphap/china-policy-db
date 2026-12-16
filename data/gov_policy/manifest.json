@@ -2,7 +2,7 @@
   "backfill_failures": [],
   "categories": {
     "bumenfile": {
-      "last_crawled_at": "2026-12-15T16:09:48+00:00",
+      "last_crawled_at": "2026-12-16T09:57:20+00:00",
       "last_seen_records": 9,
       "name": "国务院部门文件",
       "query_t": "zhengcelibrary_bm",
@@ -10,7 +10,7 @@
       "total_pages": 1
     },
     "gongbao": {
-      "last_crawled_at": "2026-12-15T16:09:52+00:00",
+      "last_crawled_at": "2026-12-16T09:57:24+00:00",
       "last_seen_records": 6,
       "name": "国务院公报",
       "query_t": "zhengcelibrary_gb",
@@ -18,7 +18,7 @@
       "total_pages": 1
     },
     "gongwen": {
-      "last_crawled_at": "2026-12-15T16:09:46+00:00",
+      "last_crawled_at": "2026-12-16T09:57:18+00:00",
       "last_seen_records": 2,
       "name": "国务院文件",
       "query_t": "zhengcelibrary_gw",
@@ -26,11 +26,11 @@
       "total_pages": 1
     },
     "otherfile": {
-      "last_crawled_at": "2026-12-15T16:09:50+00:00",
-      "last_seen_records": 19,
+      "last_crawled_at": "2026-12-16T09:57:22+00:00",
+      "last_seen_records": 21,
       "name": "政策解读",
       "query_t": "zhengcelibrary_or",
-      "total_count": 19,
+      "total_count": 21,
       "total_pages": 1
     }
   },
@@ -43,13 +43,13 @@
     "started_at": "2026-06-05T06:21:38+00:00",
     "window_days": 31
   },
-  "last_incremental_at": "2026-12-15T16:09:53+00:00",
+  "last_incremental_at": "2026-12-16T09:57:25+00:00",
   "last_run": {
     "fetched_pages": 4,
-    "finished_at": "2026-12-15T16:09:53+00:00",
-    "new_records": 36,
-    "parsed_records": 36616,
-    "started_at": "2026-12-15T16:09:44+00:00"
+    "finished_at": "2026-12-16T09:57:25+00:00",
+    "new_records": 38,
+    "parsed_records": 36618,
+    "started_at": "2026-12-16T09:57:15+00:00"
   },
   "last_window": {
     "categories": [
@@ -58,9 +58,9 @@
       "otherfile",
       "gongbao"
     ],
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "q": "",
-    "start_date": "2026-12-05"
+    "start_date": "2026-12-06"
   },
   "records": {}
 }
