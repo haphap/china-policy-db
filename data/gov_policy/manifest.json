@@ -2,15 +2,15 @@
   "backfill_failures": [],
   "categories": {
     "bumenfile": {
-      "last_crawled_at": "2026-12-31T02:48:46+00:00",
-      "last_seen_records": 13,
+      "last_crawled_at": "2027-01-01T02:48:58+00:00",
+      "last_seen_records": 14,
       "name": "国务院部门文件",
       "query_t": "zhengcelibrary_bm",
-      "total_count": 13,
+      "total_count": 14,
       "total_pages": 1
     },
     "gongbao": {
-      "last_crawled_at": "2026-12-31T02:48:51+00:00",
+      "last_crawled_at": "2027-01-01T02:49:02+00:00",
       "last_seen_records": 0,
       "name": "国务院公报",
       "query_t": "zhengcelibrary_gb",
@@ -18,19 +18,19 @@
       "total_pages": 1
     },
     "gongwen": {
-      "last_crawled_at": "2026-12-31T02:48:44+00:00",
-      "last_seen_records": 5,
+      "last_crawled_at": "2027-01-01T02:48:56+00:00",
+      "last_seen_records": 7,
       "name": "国务院文件",
       "query_t": "zhengcelibrary_gw",
-      "total_count": 5,
+      "total_count": 7,
       "total_pages": 1
     },
     "otherfile": {
-      "last_crawled_at": "2026-12-31T02:48:48+00:00",
-      "last_seen_records": 12,
+      "last_crawled_at": "2027-01-01T02:49:00+00:00",
+      "last_seen_records": 18,
       "name": "政策解读",
       "query_t": "zhengcelibrary_or",
-      "total_count": 12,
+      "total_count": 18,
       "total_pages": 1
     }
   },
@@ -43,13 +43,13 @@
     "started_at": "2026-06-05T06:21:38+00:00",
     "window_days": 31
   },
-  "last_incremental_at": "2026-12-31T02:48:51+00:00",
+  "last_incremental_at": "2027-01-01T02:49:03+00:00",
   "last_run": {
     "fetched_pages": 4,
-    "finished_at": "2026-12-31T02:48:51+00:00",
-    "new_records": 30,
-    "parsed_records": 36665,
-    "started_at": "2026-12-31T02:48:42+00:00"
+    "finished_at": "2027-01-01T02:49:03+00:00",
+    "new_records": 39,
+    "parsed_records": 36675,
+    "started_at": "2027-01-01T02:48:52+00:00"
   },
   "last_window": {
     "categories": [
@@ -58,9 +58,9 @@
       "otherfile",
       "gongbao"
     ],
-    "end_date": "2026-12-31",
+    "end_date": "2027-01-01",
     "q": "",
-    "start_date": "2026-12-21"
+    "start_date": "2026-12-22"
   },
   "records": {}
 }
