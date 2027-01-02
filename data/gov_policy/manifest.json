@@ -2,15 +2,15 @@
   "backfill_failures": [],
   "categories": {
     "bumenfile": {
-      "last_crawled_at": "2027-01-01T02:48:58+00:00",
-      "last_seen_records": 14,
+      "last_crawled_at": "2027-01-02T02:47:06+00:00",
+      "last_seen_records": 12,
       "name": "国务院部门文件",
       "query_t": "zhengcelibrary_bm",
-      "total_count": 14,
+      "total_count": 12,
       "total_pages": 1
     },
     "gongbao": {
-      "last_crawled_at": "2027-01-01T02:49:02+00:00",
+      "last_crawled_at": "2027-01-02T02:47:10+00:00",
       "last_seen_records": 0,
       "name": "国务院公报",
       "query_t": "zhengcelibrary_gb",
@@ -18,7 +18,7 @@
       "total_pages": 1
     },
     "gongwen": {
-      "last_crawled_at": "2027-01-01T02:48:56+00:00",
+      "last_crawled_at": "2027-01-02T02:47:04+00:00",
       "last_seen_records": 7,
       "name": "国务院文件",
       "query_t": "zhengcelibrary_gw",
@@ -26,11 +26,11 @@
       "total_pages": 1
     },
     "otherfile": {
-      "last_crawled_at": "2027-01-01T02:49:00+00:00",
-      "last_seen_records": 18,
+      "last_crawled_at": "2027-01-02T02:47:08+00:00",
+      "last_seen_records": 17,
       "name": "政策解读",
       "query_t": "zhengcelibrary_or",
-      "total_count": 18,
+      "total_count": 17,
       "total_pages": 1
     }
   },
@@ -43,13 +43,13 @@
     "started_at": "2026-06-05T06:21:38+00:00",
     "window_days": 31
   },
-  "last_incremental_at": "2027-01-01T02:49:03+00:00",
+  "last_incremental_at": "2027-01-02T02:47:11+00:00",
   "last_run": {
     "fetched_pages": 4,
-    "finished_at": "2027-01-01T02:49:03+00:00",
-    "new_records": 39,
+    "finished_at": "2027-01-02T02:47:11+00:00",
+    "new_records": 36,
     "parsed_records": 36675,
-    "started_at": "2027-01-01T02:48:52+00:00"
+    "started_at": "2027-01-02T02:47:01+00:00"
   },
   "last_window": {
     "categories": [
@@ -58,9 +58,9 @@
       "otherfile",
       "gongbao"
     ],
-    "end_date": "2027-01-01",
+    "end_date": "2027-01-02",
     "q": "",
-    "start_date": "2026-12-22"
+    "start_date": "2026-12-23"
   },
   "records": {}
 }
